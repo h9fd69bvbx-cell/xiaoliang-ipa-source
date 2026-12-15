@@ -1,0 +1,150 @@
+{
+  "apps": [
+    {
+      "asset_regex": "^LiveContainer\\+SideStore\\.ipa$",
+      "category": "侧载工具",
+      "channel": "stable",
+      "description_zh": "在容器里运行 IPA，不占自签 App 名额；二合一版自带 SideStore 负责续签。导入 IPA 后在 LiveContainer 里点开运行。",
+      "developerName": "LiveContainer Team",
+      "featured": true,
+      "iconURL": "https://github.com/LiveContainer.png",
+      "name": "LiveContainer + SideStore",
+      "repo": "LiveContainer/LiveContainer",
+      "subtitle": "无限装 IPA 的容器，自带 SideStore 续签",
+      "tintColor": "5E5CE6"
+    },
+    {
+      "asset_regex": "^SideStore\\.ipa$",
+      "category": "侧载工具",
+      "channel": "any",
+      "description_zh": "免电脑自签工具：用个人 Apple ID 签名安装 IPA，7 天内在手机上点 Refresh 续签。注意官方新版可能以预览版形式发布。",
+      "developerName": "SideStore Team",
+      "featured": true,
+      "iconURL": "https://github.com/SideStore.png",
+      "name": "SideStore",
+      "repo": "SideStore/SideStore",
+      "subtitle": "用自己 Apple ID 自签 IPA，手机上续签",
+      "tintColor": "0A84FF"
+    },
+    {
+      "asset_regex": "^SideInstaller\\.ipa$",
+      "category": "侧载工具",
+      "channel": "stable",
+      "description_zh": "配合 a-Shell mini 和 WireGuard 回环，在 iOS 27 设备上不用电脑就能装好 SideStore + LiveContainer。",
+      "developerName": "FrizzleM",
+      "featured": true,
+      "iconURL": "https://github.com/FrizzleM.png",
+      "name": "SideInstaller",
+      "repo": "FrizzleM/SideInstaller",
+      "subtitle": "iOS 27 上免电脑安装 SideStore",
+      "tintColor": "30D158"
+    },
+    {
+      "asset_regex": "\\.ipa$",
+      "category": "侧载工具",
+      "channel": "stable",
+      "description_zh": "通过开发者调试通道给 App 启用 JIT，模拟器和虚拟机类 App 需要它才能满速运行。需要开发者模式和配对文件。",
+      "developerName": "StikDebug Team",
+      "iconURL": "https://github.com/StikDebug.png",
+      "name": "StikDebug",
+      "repo": "StikDebug/StikDebug",
+      "subtitle": "给自签 App 开 JIT 的调试工具",
+      "tintColor": "FF9F0A"
+    },
+    {
+      "asset_regex": "^UTM-SE\\.ipa$",
+      "category": "工具",
+      "channel": "stable",
+      "description_zh": "UTM 慢速版，不需要 JIT 就能运行虚拟机（速度较慢）。系统镜像需要自己准备。",
+      "developerName": "UTM Team",
+      "featured": true,
+      "iconURL": "https://github.com/utmapp.png",
+      "name": "UTM SE",
+      "repo": "utmapp/UTM",
+      "subtitle": "在 iPhone 上跑 Windows / Linux 虚拟机",
+      "tintColor": "FF9500"
+    },
+    {
+      "asset_regex": "^iSH\\.ipa$",
+      "category": "工具",
+      "channel": "any",
+      "description_zh": "在 iOS 上运行 Alpine Linux shell，可以用 apk 装常用命令行工具。官方以自动构建版发布，可能有小毛病。",
+      "developerName": "ish-app",
+      "iconURL": "https://github.com/ish-app.png",
+      "name": "iSH",
+      "repo": "ish-app/ish",
+      "subtitle": "iPhone 上的 Alpine Linux 终端",
+      "tintColor": "000000"
+    },
+    {
+      "asset_regex": "\\.ipa$",
+      "category": "工具",
+      "channel": "stable",
+      "description_zh": "iOS 上的开源磁力/BT 下载工具。请只下载你有权获取的内容。",
+      "developerName": "XITRIX",
+      "iconURL": "https://github.com/XITRIX.png",
+      "name": "iTorrent",
+      "repo": "XITRIX/iTorrent",
+      "subtitle": "开源 BT 下载客户端",
+      "tintColor": "34C759"
+    },
+    {
+      "asset_regex": "^Delta.*\\.ipa$",
+      "category": "模拟器",
+      "channel": "stable",
+      "description_zh": "支持 NES、SNES、N64、GBA、NDS 的开源模拟器。游戏 ROM 需要自己准备合法来源的备份。",
+      "developerName": "Riley Testut",
+      "featured": true,
+      "iconURL": "https://github.com/RileyTestut.png",
+      "name": "Delta",
+      "repo": "rileytestut/Delta",
+      "subtitle": "任天堂多机种模拟器",
+      "tintColor": "5CA9E6"
+    },
+    {
+      "asset_regex": "^PPSSPP-iOS.*\\.ipa$",
+      "category": "模拟器",
+      "channel": "stable",
+      "description_zh": "开源 PSP 模拟器，支持存档状态和金手指。游戏镜像需要自己准备合法来源的备份。",
+      "developerName": "Henrik Rydgård",
+      "iconURL": "https://github.com/hrydgard.png",
+      "name": "PPSSPP",
+      "repo": "hrydgard/ppsspp",
+      "subtitle": "PSP 模拟器",
+      "tintColor": "1ABC9C"
+    },
+    {
+      "asset_regex": "^Provenance-[0-9.]+-iOS\\.ipa$",
+      "category": "模拟器",
+      "channel": "stable",
+      "description_zh": "支持任天堂、世嘉、索尼等多个平台的模拟器前端。安装包约 1GB，下载前确认流量和空间；ROM 需要自己准备。",
+      "developerName": "Provenance Emu",
+      "iconURL": "https://github.com/Provenance-Emu.png",
+      "name": "Provenance",
+      "repo": "Provenance-Emu/Provenance",
+      "subtitle": "多机种模拟器合集（包体较大）",
+      "tintColor": "2B4C7E"
+    },
+    {
+      "asset_regex": "\\.ipa$",
+      "category": "游戏",
+      "channel": "any",
+      "description_zh": "Minecraft Java 版启动器，需要你自己的正版微软账号登录。启用 JIT 后运行更流畅。",
+      "developerName": "PojavLauncher Team",
+      "iconURL": "https://github.com/PojavLauncherTeam.png",
+      "name": "PojavLauncher",
+      "repo": "PojavLauncherTeam/PojavLauncher_iOS",
+      "subtitle": "在 iPhone 上玩 Minecraft Java 版",
+      "tintColor": "44BD32"
+    }
+  ],
+  "source": {
+    "description": "小亮软件源：只收录官方或开源项目在 GitHub 发布的原始 IPA，不收录破解版、解锁版和来路不明的修改包。脚本每天自动检查各项目最新发布，更新版本号、大小和下载链接；IPA 直接下载自原项目，不经本站转存。",
+    "identifier": "com.xiaoliang.ipa-source",
+    "name": "小亮软件源",
+    "site_base_url": "https://h9fd69bvbx-cell.github.io/xiaoliang-ipa-source",
+    "subtitle": "自动收集官方 / 开源 IPA，SideStore 与 LiveContainer 可用",
+    "tintColor": "0A84FF",
+    "icon_url": "https://github.com/h9fd69bvbx-cell.png"
+  }
+}
