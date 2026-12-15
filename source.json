@@ -187,17 +187,18 @@
       "size": 4602446,
       "version": "1.3.3",
       "versionDate": "2026-08-22T06:20:16Z",
-      "versionDescription": "官方发布，直接下载自 ish-app/ish 的 GitHub Release。",
+      "versionDescription": "官方发布 builds/813，直接下载自 ish-app/ish 的 GitHub Release。",
       "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
       "minOSVersion": "11.0",
       "versions": [
         {
           "version": "1.3.3",
           "date": "2026-08-22T06:20:16Z",
-          "localizedDescription": "官方发布，直接下载自 ish-app/ish 的 GitHub Release。",
+          "localizedDescription": "官方发布 builds/813，直接下载自 ish-app/ish 的 GitHub Release。",
           "downloadURL": "https://github.com/ish-app/ish/releases/download/builds/813/iSH.ipa",
           "size": 4602446,
-          "minOSVersion": "11.0"
+          "minOSVersion": "11.0",
+          "buildVersion": "813"
         }
       ],
       "appPermissions": {
@@ -218,17 +219,18 @@
       "size": 25073464,
       "version": "2.3.0",
       "versionDate": "2026-12-01T13:25:01Z",
-      "versionDescription": "官方发布，直接下载自 XITRIX/iTorrent 的 GitHub Release。",
+      "versionDescription": "官方发布 v2.3.0-1，直接下载自 XITRIX/iTorrent 的 GitHub Release。",
       "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
       "minOSVersion": "16.0",
       "versions": [
         {
           "version": "2.3.0",
           "date": "2026-12-01T13:25:01Z",
-          "localizedDescription": "官方发布，直接下载自 XITRIX/iTorrent 的 GitHub Release。",
+          "localizedDescription": "官方发布 v2.3.0-1，直接下载自 XITRIX/iTorrent 的 GitHub Release。",
           "downloadURL": "https://github.com/XITRIX/iTorrent/releases/download/v2.3.0-1/iTorrent.ipa",
           "size": 25073464,
-          "minOSVersion": "16.0"
+          "minOSVersion": "16.0",
+          "buildVersion": "1"
         }
       ],
       "appPermissions": {
@@ -248,18 +250,19 @@
       "category": "模拟器",
       "size": 87734964,
       "version": "1.6",
-      "versionDate": "2024-07-11T01:08:23Z",
-      "versionDescription": "官方发布，直接下载自 rileytestut/Delta 的 GitHub Release。",
+      "versionDate": "2024-07-11T01:03:38Z",
+      "versionDescription": "官方发布 v1.6，直接下载自 rileytestut/Delta 的 GitHub Release。",
       "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
       "minOSVersion": "14.0",
       "versions": [
         {
           "version": "1.6",
-          "date": "2024-07-11T01:08:23Z",
-          "localizedDescription": "官方发布，直接下载自 rileytestut/Delta 的 GitHub Release。",
+          "date": "2024-07-11T01:03:38Z",
+          "localizedDescription": "官方发布 v1.6，直接下载自 rileytestut/Delta 的 GitHub Release。",
           "downloadURL": "https://github.com/rileytestut/Delta/releases/download/v1.6/Delta_1_6.ipa",
           "size": 87734964,
-          "minOSVersion": "14.0"
+          "minOSVersion": "14.0",
+          "buildVersion": "102"
         }
       ],
       "appPermissions": {
