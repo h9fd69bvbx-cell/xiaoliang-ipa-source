@@ -280,21 +280,21 @@
       "iconURL": "https://github.com/hrydgard.png",
       "tintColor": "1ABC9C",
       "category": "模拟器",
-      "size": 20507061,
-      "version": "20000.1.0",
-      "versionDate": "2026-12-16T21:12:14Z",
-      "versionDescription": "官方发布 v2.0.1，直接下载自 hrydgard/ppsspp 的 GitHub Release。",
-      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
+      "size": 20556282,
+      "version": "20000.2.0",
+      "versionDate": "2026-12-22T18:26:10Z",
+      "versionDescription": "官方发布 v2.0.2，直接下载自 hrydgard/ppsspp 的 GitHub Release。",
+      "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
       "minOSVersion": "15.0",
       "versions": [
         {
-          "version": "20000.1.0",
-          "date": "2026-12-16T21:12:14Z",
-          "localizedDescription": "官方发布 v2.0.1，直接下载自 hrydgard/ppsspp 的 GitHub Release。",
-          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.1/PPSSPP-iOS-v2.0.1.ipa",
-          "size": 20507061,
+          "version": "20000.2.0",
+          "date": "2026-12-22T18:26:10Z",
+          "localizedDescription": "官方发布 v2.0.2，直接下载自 hrydgard/ppsspp 的 GitHub Release。",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
           "minOSVersion": "15.0",
-          "buildVersion": "20000.1.0"
+          "buildVersion": "20000.2.0"
         }
       ],
       "appPermissions": {
